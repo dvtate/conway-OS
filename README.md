@@ -26,6 +26,10 @@ X           - kill cell at cursor
 It spams io_wait to slow down the animation and on some machines this can result in physical damage.
 I am not responsible for any damage you cause with this software.
 
+## Age Verification
+This OS is not compatible with jurisdictions requiring OS-level age verification. If your jurisdiction
+falls into this category I recommend either moving or not installing this toy OS.
+
 ## TODO
 - splash screen with controls ([enter] to continue)
 - use PIT instead of spamming io_wait (which can damage hardware)
